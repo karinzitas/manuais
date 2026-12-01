@@ -18,6 +18,8 @@ Essa etapa deve ser realizada tanto para os planos de benefícios (RECON Fundaç
 ### Remover os dados contábeis
 Se a rotina de fechamento já tiver sido concluída, também será necessário remover os dados contábeis gerados. Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Remover > definir a data inicial e a data final dos dias cujos dados contábeis serão gerados novamente > selecionar Informações Geradas > selecionar **apenas** Dados Contábeis > Remover.
 
+Conferir se os dados foram realmente excluídos: módulo Contábil > Parâmetros > Dados Contábeis > Filtrar pela data desejada.
+
 ## Diferenças no Caixa
 As diferenças no fechamento do Caixa, tanto dos planos de benefícios quanto dos fundos exclusivos de gestão própria, podem ocorrer por provisões do XML que não foram integradas corretamente para o Mitra ou por despesas que não são capturadas pela integração.
 
