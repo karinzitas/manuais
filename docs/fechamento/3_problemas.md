@@ -7,11 +7,13 @@ Durante a rotina, um dos erros operacionais que podem acontecer é a integraçã
 ### Remover as informações importadas
 Com o programa **[RECON] FUNDAÇÃO CERES** selecionado, clicar em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Remover > definir a data inicial e a data final dos dias cujos dados serão removidos > selecionar Informações Importadas > Selecionar Tudo > Remover. Será necessário digitar EXCLUIR na janela que aparecer para que a remoção dos dados se complete.
 
+### Remover informações duplicadas dos fundos
+Com os **Fundos Exclusivos** (![botao](imagens/botao_fundos.png){width="2%"}) selecionados, seguir os mesmos passos apresentados para a remoção de informações importadas.
+
 ### Remover as operações compromissadas
 Na integração dos dados, são geradas informações sobre operações compromissadas, que também precisam ser removidas: Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Renda Fixa > Operações de renda fixa com filtro > definir as mesmas datas do passo anterior > filtrar apenas as OP_COMP_PRE e remover todas (em caso de nova integração) ou as duplicadas (em caso de erro de integração realizada de forma duplicada).
 
-### Remover informações duplicadas dos fundos
-Com os **Fundos Exclusivos** (![botao](imagens/botao_fundos.png){width="2%"}) selecionados, seguir os mesmos passos apresentados para a remoção de informações importadas.
+Essa etapa deve ser realizada tanto para os planos de benefícios (RECON Fundação Ceres) quanto para os Fundos Exclusivos.
 
 ### Remover os dados contábeis
 Se a rotina de fechamento já tiver sido concluída, também será necessário remover os dados contábeis gerados. Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Remover > definir a data inicial e a data final dos dias cujos dados contábeis serão gerados novamente > selecionar Informações Geradas > selecionar **apenas** Dados Contábeis > Remover.
