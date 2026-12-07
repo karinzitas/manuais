@@ -8,7 +8,9 @@ Durante a rotina, um dos erros operacionais que podem acontecer é a integraçã
 Com o programa **[RECON] FUNDAÇÃO CERES** selecionado, clicar em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Remover > definir a data inicial e a data final dos dias cujos dados serão removidos > selecionar Informações Importadas > Selecionar Tudo > Remover. Será necessário digitar EXCLUIR na janela que aparecer para que a remoção dos dados se complete.
 
 ### Remover informações duplicadas dos fundos
-Com os **Fundos Exclusivos** (![botao](imagens/botao_fundos.png){width="2%"}) selecionados, seguir os mesmos passos apresentados para a remoção de informações importadas.
+Em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Lançamentos, filtrar as datas afetadas (duplicadas ou que precisam ser removidas devido a reprocessamento), selecionar os lançamentos a serem removidos e Remover.
+
+Alternativamente, é possível remover todos os lançamentos dos fundos nas datas afetadas e fazer a integração D-2 novamente, mantendo apenas os XML dos **fundos** na pasta FUNDOS RECON.
 
 ### Remover as operações compromissadas
 Na integração dos dados, são geradas informações sobre operações compromissadas, que também precisam ser removidas: Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Renda Fixa > Operações de renda fixa com filtro > definir as mesmas datas do passo anterior > filtrar apenas as OP_COMP_PRE e remover todas (em caso de nova integração) ou as duplicadas (em caso de erro de integração realizada de forma duplicada).
