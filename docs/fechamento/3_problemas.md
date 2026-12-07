@@ -1,4 +1,4 @@
-# Referência de problemas da rotina de fechamento
+<img width="118" height="21" alt="image" src="https://github.com/user-attachments/assets/7048c6fc-8508-4f31-996c-627e9c354b99" /># Referência de problemas da rotina de fechamento
 Os eventuais problemas com a rotina de fechamento envolvem diferenças de quantidade, PU, financeiro ativo ou financeiro passivo entre os dados do custodiante e do Mitra. Essas divergências podem ocorrer por erros operacionais, como a integração duplicada dos arquivos XML de um dia, ou por erros estruturais, como a não captura de informações necessárias do arquivo XML pelos programas do Mitra.
 
 ## Remover informações duplicadas ou reprocessamento da estrutura de carteiras
@@ -49,6 +49,27 @@ Assim como as despesas financeiras, os recebimentos da venda do Ed. José Guerra
 De forma similar, também se faz necessário ajustar os recebimentos do FII Hermes. Por mais que os valores das 48 parcelas estejam já lançados e provisionados no Mitra, o valor da parcela que cada plano vai receber não é atualizado pelo INPC. Além disso, a Phorbis costuma adiantar o pagamento em relação à data provisionada no Mitra.
 
 Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Fundos > Fundos > na janela que abrir, digitar "FII Hermes" em Nome para filtrar apenas os lançamentos desse "fundo". Depois, filtrar pela data do mês em exercício e editar cada lançamento, atualizando a **Data de liquidação** e o **Financeiro**, com o valor apresentado no demonstrativo de caixa.
+
+## Mudança de nome de fundo
+Quando há mudança no nome do fundo no Mitra (Produto), é necessário incluir a associação contábil e o de-para, para que o programa entenda a associação entre "diferentes" produtos como sendo todos referentes ao mesmo.
+
+### Associação Contábil
+Na aba Contábil > Parâmetros > Associação Contábil:
+
+1. Clicar em Filtrar (para filtrar tudo) e selecionar o produto que teve o nome alterado.
+2. Clicar com a direita nas linhas e exportar todos os campos para o clipboard.
+3. Colar numa planilha excel e atualizar a coluna Produto para o novo nome do fundo.
+4. Copiar as linhas inteiras e, no Mitra, selecionar Importação > Colar > Salvar.
+
+> Atenção: verificar que a coluna Conta Contábil está formatada no modelo "1010102010100" (numérico sem casa decimal ou texto), e não notação científica ao cola no Mitra.
+
+### De Para
+Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Integrações > De Para > De Para:
+
+1. Na aba De Para, em Cadastro, filtrar Conjunto De Para = "[CERES]".
+2. Na coluna "Nome De", procurar o fundo que teve o nome alterado e exportar todos os campos para o clipboard.
+3. Colar numa planilha excel e atualizar a coluna Nome De para o novo nome do fundo.
+4. Copiar as linhas inteiras e, no Mitra, selecionar Importação > Colar > Salvar.
 
 ## Anotações
 ### Sobre títulos públicos comprados a termo
