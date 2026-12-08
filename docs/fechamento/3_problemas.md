@@ -1,4 +1,4 @@
-<img width="118" height="21" alt="image" src="https://github.com/user-attachments/assets/7048c6fc-8508-4f31-996c-627e9c354b99" /># Referência de problemas da rotina de fechamento
+# Referência de problemas da rotina de fechamento
 Os eventuais problemas com a rotina de fechamento envolvem diferenças de quantidade, PU, financeiro ativo ou financeiro passivo entre os dados do custodiante e do Mitra. Essas divergências podem ocorrer por erros operacionais, como a integração duplicada dos arquivos XML de um dia, ou por erros estruturais, como a não captura de informações necessárias do arquivo XML pelos programas do Mitra.
 
 ## Remover informações duplicadas ou reprocessamento da estrutura de carteiras
@@ -7,10 +7,10 @@ Durante a rotina, um dos erros operacionais que podem acontecer é a integraçã
 ### Remover as informações importadas
 Com o programa **[RECON] FUNDAÇÃO CERES** selecionado, clicar em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Remover > definir a data inicial e a data final dos dias cujos dados serão removidos > selecionar Informações Importadas > Selecionar Tudo > Remover. Será necessário digitar EXCLUIR na janela que aparecer para que a remoção dos dados se complete.
 
-### Remover informações duplicadas dos fundos
-Em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Lançamentos, filtrar as datas afetadas (duplicadas ou que precisam ser removidas devido a reprocessamento), selecionar os lançamentos a serem removidos e Remover.
+### Remover as informações importadas apenas dos fundos exclusivos:
+Com a estrutura **[FUNDOS EXCLUSIVOS]** > EROS FIM CREDITO PRIVADO e/ou FI AGROCIENCIA ACOES, realizar o mesmo procedimento acima.
 
-Alternativamente, é possível remover todos os lançamentos dos fundos nas datas afetadas e fazer a integração D-2 novamente, mantendo apenas os XML dos **fundos** na pasta FUNDOS RECON.
+Além disso, conferir os lançamentos em Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Lançamentos, filtrar as datas afetadas (duplicadas ou que precisam ser removidas devido a reprocessamento), selecionar os lançamentos a serem removidos e Remover.
 
 ### Remover as operações compromissadas
 Na integração dos dados, são geradas informações sobre operações compromissadas, que também precisam ser removidas: Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Renda Fixa > Operações de renda fixa com filtro > definir as mesmas datas do passo anterior > filtrar apenas as OP_COMP_PRE e remover todas (em caso de nova integração) ou as duplicadas (em caso de erro de integração realizada de forma duplicada).
@@ -53,7 +53,7 @@ De forma similar, também se faz necessário ajustar os recebimentos do FII Herm
 Cadastros Gerais (![botao](imagens/botao_cadastros_gerais.png){width="2%"}) > Operações > Fundos > Fundos > na janela que abrir, digitar "FII Hermes" em Nome para filtrar apenas os lançamentos desse "fundo". Depois, filtrar pela data do mês em exercício e editar cada lançamento, atualizando a **Data de liquidação** e o **Financeiro**, com o valor apresentado no demonstrativo de caixa.
 
 ## Mudança de nome de fundo
-Quando há mudança no nome do fundo no Mitra (Produto), é necessário incluir a associação contábil e o de-para, para que o programa entenda a associação entre "diferentes" produtos como sendo todos referentes ao mesmo.
+Quando há mudança no nome do fundo no Mitra (Produto), é necessário incluir a associação contábil e o de-para, para que o programa entenda a associação entre "diferentes" produtos como sendo todos referentes ao mesmo. Dessa forma, o produto em questão estará presente na geração dos dados contábeis.
 
 ### Associação Contábil
 Na aba Contábil > Parâmetros > Associação Contábil:
