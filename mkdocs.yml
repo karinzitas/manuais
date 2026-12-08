@@ -34,3 +34,5 @@ nav:
     - Caixa online: proj_caixa/caixa_online.md
   - Projeto Risco de Liquidez:
     - Recebimentos: risco_liquidez/recebimentos.md
+  - Automatizações:
+    - Arquivos <code>.bat</code>: automatizacoes/arquivos_bat.md
