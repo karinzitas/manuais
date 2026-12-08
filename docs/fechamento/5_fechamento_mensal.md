@@ -1,4 +1,14 @@
 # Rotina de fechamento mensal
+Em resumo, o fechamento mensal consiste em:
+
+1. Liberação do último dia do mês (Bradesco)
+2. Provisões para fechamento (Sumoi)
+4. Rentabilidade prévia (Sumoi)
+5. Conciliação do último dia do mês (Sumoi)
+3. Diferenças de caixa do fechamento (Gcont)
+4. Ajuste de rendimentos (Sumoi)
+5. Checagem de patrimônio (Sumoi)
+6. Ajuste contábil (Sumoi)
 
 ## Provisões para o fechamento
 As provisões de fechamento são geradas com os arquivos XML dos planos de benefícios no último dia **útil** do mês.
@@ -21,3 +31,22 @@ As provisões de fechamento são geradas com os arquivos XML dos planos de benef
     *  evaldo@ceres.org.br
     *  lista.monitoramento@ceres.org.br
 
+## Rentabilidade prévia
+A rentabilidade prévia dos planos de benefícios da modalidade Flex para o fechamento é gerada com os arquivos XML do último dia útil do mês.
+
+1. Salvar os arquivos na pasta <code>G:/Drives compartilhados/GEMOI/BackOffice/Rentabilidade prévia Planos Flex/Arquivos</code> dos seguintes planos:
+   * 009129 - Embrapa Flex
+   * 009139 - Ceres Flex
+   * 009148 - Epagri Flex
+   * 009151 - Emater MG Flex
+   * 009154 - Epamig Flex
+   * 009156 - Cidasc Flex
+   * 010657 - ABDI Flex
+   * 011431 - Emater DF Flex
+   * 015615 - Família Ceres
+2. Executar o arquivo <code>Gerador - Rentabilidade Prévia Planos Flex.bat</code>, na pasta anterior.
+3. Salvar o arquivo gerado na pasta do respectivo ano.
+4. Abrir o arquivo, ajustar o tamanho das colunas, tirar um print e enviar o print + planilha para:
+    *  gcont@ceres.org.br
+    *  evaldo@ceres.org.br
+    *  lista.monitoramento@ceres.org.br
